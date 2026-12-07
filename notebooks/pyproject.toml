@@ -5,8 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "boto3>=1.44.7",
     "ipykernel>=7.4.0",
     "jupyterlab>=4.6.6",
     "matplotlib>=3.11.2",
     "pandas>=3.1.1",
+    "python-dotenv>=1.0.0",
 ]
