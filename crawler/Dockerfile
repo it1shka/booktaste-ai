@@ -5,4 +5,4 @@ RUN uv sync --locked --no-install-project
 COPY src/ src/
 RUN uv sync --locked
 ENV UV_NO_DEV=1 UV_NO_SYNC=1
-CMD ["uv", "run", "crawler"]
+CMD ["uv", "run", "crawler", "--help"]

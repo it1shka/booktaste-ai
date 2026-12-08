@@ -1,7 +1,5 @@
-from crawler.integrations import get_s3_client
-from crawler.setup import datasets_setup
+"""Booktaste crawler package."""
 
+from crawler.cli import main
 
-def main() -> None:
-    s3 = get_s3_client()
-    datasets_setup(s3)
+__all__ = ["main"]
